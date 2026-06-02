@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/mainbg"
+    tools:context=".page3">
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:textSize="35sp"
+        android:layout_marginVertical="80dp"
+        android:textColor="@color/white"
+        android:layout_gravity="center"
+        android:layout_marginHorizontal="30dp"
+        android:fontFamily="monospace"
+        android:text="Sign up page" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        app:startIconDrawable="@drawable/outline_alternate_email_24"
+        android:layout_marginHorizontal="20dp"
+        android:background="@drawable/greybg"
+        android:gravity="center_vertical"
+        android:textColorHint="@color/white"
+        app:boxBackgroundMode="none"
+        android:layout_height="60dp">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:id="@+id/etmail"
+            android:hint="Enter Your Gmail Id" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:background="@drawable/greybg"
+        app:startIconDrawable="@drawable/baseline_person_24"
+        android:gravity="center_vertical"
+        android:layout_marginHorizontal="20dp"
+        android:textColorHint="@color/white"
+        app:boxBackgroundMode="none"
+        android:layout_marginVertical="20dp"
+        android:layout_height="60dp">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:id="@+id/etusername"
+            android:hint="Enter Your Username" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:background="@drawable/greybg"
+        app:startIconDrawable="@drawable/baseline_123_24"
+        android:gravity="center_vertical"
+        android:layout_marginHorizontal="20dp"
+        android:textColorHint="@color/white"
+        app:boxBackgroundMode="none"
+        android:layout_height="60dp">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:id="@+id/etphoneno"
+            android:hint="Enter Your Phone Number" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:background="@drawable/greybg"
+        app:startIconDrawable="@drawable/outline_lock_24"
+        android:gravity="center_vertical"
+        android:layout_marginHorizontal="20dp"
+        app:boxBackgroundMode="none"
+        android:layout_marginVertical="20dp"
+        android:textColorHint="@color/white"
+        app:endIconMode="password_toggle"
+        android:layout_height="60dp">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:id="@+id/etpassword"
+            android:hint="Enter your password" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <Button
+        android:id="@+id/btnsignup"
+        android:layout_width="120dp"
+        android:layout_marginVertical="30dp"
+        android:layout_gravity="center"
+        android:layout_height="wrap_content"
+        android:background="@drawable/greybg"
+        android:fontFamily="monospace"
+        android:textColor="@color/white"
+        android:text="SIGN UP" />
+
+    <TextView
+        android:id="@+id/txtOR"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:textColor="@color/white"
+        android:layout_gravity="center"
+        android:gravity="center_horizontal"
+        android:layout_marginHorizontal="30dp"
+        android:fontFamily="monospace"
+        android:text="----------------- OR ------------------" />
+
+    <Button
+        android:id="@+id/btnsignIN"
+        android:layout_width="120dp"
+        android:layout_marginVertical="10dp"
+        android:layout_gravity="center"
+        android:layout_height="wrap_content"
+        android:background="@drawable/greybg"
+        android:fontFamily="monospace"
+        android:textColor="@color/white"
+        android:text="SIGN IN" />
+
+</LinearLayout>

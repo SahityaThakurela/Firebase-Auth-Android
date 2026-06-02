@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "668998571096",
+    "project_id": "sign-up-project-2cfc1",
+    "storage_bucket": "sign-up-project-2cfc1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:668998571096:android:365d648056714da2eee62d",
+        "android_client_info": {
+          "package_name": "com.example.splashsigninpage"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2OixEcBmpST_EYsm2kFNLt5yfX0sGiqs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
